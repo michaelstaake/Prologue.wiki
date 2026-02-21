@@ -53,19 +53,19 @@ Your hosting account or web server must support:
 
    Update the top section with your details:
 
-   `define('CONFIG_DB_HOST', 'localhost');           // Your database host`
-   `define('CONFIG_DB_USER', 'your_db_user');        // Database username`
-   `define('CONFIG_DB_PASS', 'your_db_password');    // Database password`
-   `define('CONFIG_DB_NAME', 'your_db_name');        // Database name`
+$CONFIG_DB_HOST = 'localhost'; //in most cases you can leave this as localhost
+$CONFIG_DB_USER = 'example';
+$CONFIG_DB_PASS = 'example';
+$CONFIG_DB_NAME = 'example';
 
-   `define('CONFIG_APP_URL', 'https://chat.example.com');   // Full URL, no trailing slash`
-   `define('CONFIG_APP_BASE_PATH', '');                     // Leave blank unless using a subfolder`
+$CONFIG_APP_URL = 'https://example.com'; //example: https://example.com or https://prologue.example.com
+$CONFIG_APP_SUBFOLDER = ''; //leave this blank unless running in a subfolder. if using a subfolder like https://example.com/prologue the value of this would be the name of the subfolder in this case prologue
 
-   Also set these three paths (the example values usually work on cPanel — just change the username part):
+   Also set these three paths (the example values usually work on cPanel — just replace example with your account username):
 
-   `define('CONFIG_STORAGE_FILESYSTEM_ROOT', '/home/yourusername/storage');`
-   `define('CONFIG_ERROR_LOG_FILE', '/home/yourusername/storage/error.log');`
-   `define('CONFIG_DATABASE_SCHEMA_FILE', '/home/yourusername/database.sql');`
+$CONFIG_STORAGE_FILESYSTEM_ROOT = '/home/example/storage';
+$CONFIG_LOG_DIRECTORY = '/home/example/storage/logs';
+$CONFIG_DATABASE_SCHEMA_FILE = '/home/example/database.sql';
 
 6. **Visit Your Site**  
    Open your browser and go to your Prologue URL (e.g. `https://chat.example.com`).  
