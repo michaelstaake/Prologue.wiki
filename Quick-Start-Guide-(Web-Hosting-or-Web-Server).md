@@ -8,7 +8,7 @@ If you haven’t picked a hosting provider yet, I’d love it if you chose one o
 ### Server Requirements
 Your hosting account or web server must support:
 
-- **PHP** 8.4 or 8.5 (common extensions including mbstring are required)
+- **PHP** 8.4 or 8.5 (common extensions including gd and mbstring are required)
 - **Apache** (or any compatible web server that supports `.htaccess` files)
 - **MySQL** (or a compatible database server)
 - **SMTP** access (required for account validation, two-factor authentication, and password resets)
