@@ -1,4 +1,4 @@
-```markdown
+
 # Self-Hosting Prologue on a Web Server
 
 **Note:** There are two main ways to host Prologue. My personal favorite (and the easiest for most people) is running it on a traditional web server. This makes it simple for the people you care about to find and use — just share the URL. Prologue works with almost any standard shared hosting account or VPS. If you'd like to run it in Docker, please refer to [this article](https://github.com/michaelstaake/Prologue/wiki/Quick-Start-Guide-(Docker))
@@ -111,4 +111,3 @@ I really hope you love it. If you run into any issues, have feedback, or just wa
 
 Happy chatting!  
 — Michael
-```
