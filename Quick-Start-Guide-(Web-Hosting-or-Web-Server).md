@@ -53,19 +53,19 @@ Your hosting account or web server must support:
 
    Update the top section with your details:
 
-   define('CONFIG_DB_HOST', 'localhost');           // Your database host
-   define('CONFIG_DB_USER', 'your_db_user');        // Database username
-   define('CONFIG_DB_PASS', 'your_db_password');    // Database password
-   define('CONFIG_DB_NAME', 'your_db_name');        // Database name
+   `define('CONFIG_DB_HOST', 'localhost');           // Your database host`
+   `define('CONFIG_DB_USER', 'your_db_user');        // Database username`
+   `define('CONFIG_DB_PASS', 'your_db_password');    // Database password`
+   `define('CONFIG_DB_NAME', 'your_db_name');        // Database name`
 
-   define('CONFIG_APP_URL', 'https://chat.example.com');   // Full URL, no trailing slash
-   define('CONFIG_APP_BASE_PATH', '');                     // Leave blank unless using a subfolder
+   `define('CONFIG_APP_URL', 'https://chat.example.com');   // Full URL, no trailing slash`
+   `define('CONFIG_APP_BASE_PATH', '');                     // Leave blank unless using a subfolder`
 
    Also set these three paths (the example values usually work on cPanel — just change the username part):
 
-   define('CONFIG_STORAGE_FILESYSTEM_ROOT', '/home/yourusername/storage');
-   define('CONFIG_ERROR_LOG_FILE', '/home/yourusername/storage/error.log');
-   define('CONFIG_DATABASE_SCHEMA_FILE', '/home/yourusername/database.sql');
+   `define('CONFIG_STORAGE_FILESYSTEM_ROOT', '/home/yourusername/storage');`
+   `define('CONFIG_ERROR_LOG_FILE', '/home/yourusername/storage/error.log');`
+   `define('CONFIG_DATABASE_SCHEMA_FILE', '/home/yourusername/database.sql');`
 
 6. **Visit Your Site**  
    Open your browser and go to your Prologue URL (e.g. `https://chat.example.com`).  
