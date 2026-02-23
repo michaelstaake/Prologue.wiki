@@ -3,7 +3,7 @@
 
 **Note:** There are two main ways to host Prologue. My personal favorite (and the easiest for most people) is running it on a traditional web server. This makes it simple for the people you care about to find and use — just share the URL. Prologue works with almost any standard shared hosting account or VPS. If you'd like to run it in Docker, please refer to [this article](https://github.com/michaelstaake/Prologue/wiki/Quick-Start-Guide-(Docker))
 
-If you haven’t picked a hosting provider yet, I’d love it if you chose one of the hosts listed on the [Prologue website](https://prologue.chat/) — it directly supports the project. That said, feel free to use whatever you already have or the cheapest option that meets the requirements. No judgment here!
+If you haven’t picked a hosting provider yet, I’d love it if you choose one of the hosts listed on the [Prologue website](https://prologue.chat/) — it directly supports the project. That said, feel free to use whatever you already have or the cheapest option that meets the requirements. No judgment here!
 
 ### Server Requirements
 Your hosting account or web server must support:
