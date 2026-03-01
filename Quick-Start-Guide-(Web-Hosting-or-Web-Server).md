@@ -26,8 +26,7 @@ Your hosting account or web server must support:
    Use FTP, cPanel File Manager, or your host’s interface to upload everything.
 
    - **Web root** (usually called `public_html`): Upload the *contents* of the `public_html` folder into your web root directory.  
-   - **Storage folder**: Upload the entire `storage` folder **outside** the web root (this holds error logs, user avatars, and chat attachments — security matters!).  
-   - **Database schema**: Upload `database.sql` **outside** the web root (the installer needs it).  
+   - **Storage folder**: Upload the entire `storage` folder **outside** the web root (this holds error logs, user avatars, and chat attachments — security matters!).  You can rename this if you'd like, but you'll just have to make sure it's correct in the config. 
 
    **Do NOT** upload `docker-compose.yml` or `Dockerfile` unless you’re using Docker.
 
@@ -62,11 +61,10 @@ $CONFIG_DB_NAME = 'example';
 $CONFIG_APP_URL = 'https://example.com'; //example: https://example.com or https://prologue.example.com
 $CONFIG_APP_SUBFOLDER = ''; //leave this blank unless running in a subfolder. if using a subfolder like https://example.com/prologue the value of this would be the name of the subfolder in this case prologue
 
-   Also set these three paths (the example values usually work on cPanel — just replace example with your account username):
+   Also set these two paths (the example values usually work on cPanel — just replace example with your account username):
 
 $CONFIG_STORAGE_FILESYSTEM_ROOT = '/home/example/storage';
 $CONFIG_LOG_DIRECTORY = '/home/example/storage/logs';
-$CONFIG_DATABASE_SCHEMA_FILE = '/home/example/database.sql';
 
 6. **Visit Your Site**  
    Open your browser and go to your Prologue URL (e.g. `https://chat.example.com`).  
