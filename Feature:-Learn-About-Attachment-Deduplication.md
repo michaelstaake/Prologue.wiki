@@ -5,5 +5,3 @@ If you aren't familiar with the concept, deduplication uses the hash value of an
 Prologue determines if content is duplicate based on the contents of the file, not the filename.
 
 On the front end, attachments are handled identically whether or not they are "original" or "duplicate" and retain their unique attachment URLs.
-
-In Settings > Admin > Config > Storage size, you can see how large Prologue's storage folder is, as well as how much space (in size and percentage) deduplication has saved.
