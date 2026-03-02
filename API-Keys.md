@@ -6,4 +6,4 @@ However, there are two types of API Keys:
 
 2. User API Keys. These have far more capability and must be kept very safe as they have full read/write access to all chats your user has access to, both private and group, and will evolve to be able to perform most other account activies as well in the future.
 
-To manage API keys, go to Control Panel > API Keys or directly to the /apikeys page
+To manage API keys, go to Settings > API Keys or directly to the /apikeys page
