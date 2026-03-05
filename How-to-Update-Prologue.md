@@ -4,13 +4,17 @@ If update checks are enabled in the admin config, when an admin user logs in, Pr
 
 In version 0.0.5, we implemented an update system that makes it very easy and safe to upgrade your Prologue instance.
 
-WEB HOSTING & WEB SERVERS: 
+## Step 1
+
+### Web Hosting & Servers
 
 Simply upload the new files to the server, overwriting the old ones. Keep in mind that if you're running Prologue on a web hosting account or web server, you typically only need to update the contents of the public_html folder. For most updates, you shouldn't need to upload the storage folder as by default it contains thousands of emoji files which may be time consuming to upload and do not change between releases.
 
-DOCKER:
+### Docker
 
 There are various ways to update your Docker container. More details to come later, but the workflow is basically the same as any other Docker container.
+
+## Step 2
 
 Once you've updated the files, the next step is to upgrade your database. First, navigate to your install. You should see an update required message. Depending on a variety of factors, you may see a button that prompts you to go to the update page. If you do not see that button, just go to /update in your browser's address bar.
 
