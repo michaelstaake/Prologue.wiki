@@ -1,3 +1,5 @@
+Requires version 0.2.10 or above!
+
 ## Reverse Proxy Setup (NGINX -> Apache/LAMP)
 If Prologue runs behind a reverse proxy, configure trusted proxy headers so generated asset URLs use the same public origin as the page.
 
